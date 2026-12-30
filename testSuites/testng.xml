@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Ecommerce Test Suite">
+    <listeners>
+        <listener class-name="Selenium_Automation_Testing_FrameWorks.Test_Components.Listeners"/>
+    </listeners>
+    <test thread-count="5" name="Error Validations Test">
+        <classes>
+            <class name="Selenium_Automation_Testing_FrameWorks.Tests.ErrorValidationsTests">
+<!--                <methods>-->
+<!--                    <include name="Submit_Order_Login_Error"/>-->
+<!--                    <include name="productErrorValidation"/>-->
+<!--                </methods>-->
+            </class>
+        </classes>
+            </test>
+
+    <test thread-count="5" name="Submit Order Test">
+        <classes>
+            <class name="Selenium_Automation_Testing_FrameWorks.Tests.SubmitOrderTest">
+<!--                <methods>-->
+<!--                    <include name="SubmitOrder"/>-->
+<!--                </methods>-->
+            </class>
+        </classes>
+    </test>
+</suite>
